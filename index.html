@@ -1,0 +1,626 @@
+<?php include 'db/db.php' ?>
+
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Collis Personal Portfolio HTML5 Template">
+    <meta name="keywords" content="Personal, Portfolio, resume, cv, developer, personal resume, expart, professional, one page, onepage, HTML5, Template">
+    <meta name="author" content="Awesome_Theme">
+
+    <title>Oyindolapo - Personal Portfolio </title>
+
+    <!-- Favicon -->
+    <link href="images/bg/111.png" rel="shortcut icon" type="image/png">
+    <link href="images/bg/111.png" rel="icon" type="image/png">
+
+    <!-- Bootstrap CSS -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- font-awesome CSS -->
+    <link href="css/font-awesome.min.css" rel="stylesheet">
+    <!-- material iconic font CSS -->
+    <link href="css/material-design-iconic-font.min.css" rel="stylesheet">
+    <!-- Animated-text CSS -->
+    <link href="css/animated-text.css" rel="stylesheet">
+    <!-- Slick CSS -->
+    <link href="css/slick.css" rel="stylesheet">
+    <!-- Slick theme CSS -->
+    <link href="css/slick-theme.css" rel="stylesheet">
+    <!-- Lightbox CSS -->
+    <link href="css/lightbox.min.css" rel="stylesheet">
+    <!-- Animate CSS -->
+    <link href="css/animate.css" rel="stylesheet">
+    <!-- YTPlayer CSS -->
+    <link href="css/jquery.mb.YTPlayer.min.css" rel="stylesheet">
+
+
+    <!-- Custom CSS -->
+    <link href="css/style.css" rel="stylesheet">
+
+    <!-- Responsive CSS -->
+    <link href="css/responsive.css" rel="stylesheet">
+
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+</head>
+
+<body id="page-top" data-spy="scroll" data-target=".navbar-fixed-top">
+
+    <!-- Preloader start -->
+    <div id="preloader">
+        <div id="loader">
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="lading"></div>
+        </div>
+    </div>
+
+    <!-- Main Header start -->
+    <header class="main-header">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-12">
+                    <!-- Navigation -->
+                    <nav class="navbar navbar-default navbar-fixed-top main-nav">
+                        <div class="container">
+                            <div class="navbar-header page-scroll">
+                                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-ex1-collapse">
+                                    <span class="sr-only">Toggle navigation</span>
+                                    <span class="icon-bar"></span>
+                                    <span class="icon-bar"></span>
+                                    <span class="icon-bar"></span>
+                                </button>
+                                <div class="navbar-brand">
+                                    <a class="logo-black" href="index-one.php"><img src="images/o.jpg" alt="">
+                                    </a>
+                                    <a class="logo-white" href="index-one.php"><img src="images/o.png" alt="">
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Collect the nav links, forms, and other content for toggling -->
+                            <div class="collapse navbar-collapse navbar-ex1-collapse">
+                                <ul class="nav navbar-nav navbar-right">
+                                    <!-- Hidden li included to remove active class from about link when scrolled up past about section -->
+                                    <li>
+                                        <a class="page-scroll" href="#page-top">Home</a>
+                                    </li>
+                                    <li>
+                                        <a class="page-scroll" href="#about">About</a>
+                                    </li>
+                                    <li>
+                                        <a class="page-scroll" href="#service">Service</a>
+                                    </li>
+                                    <li>
+                                        <a class="page-scroll" href="#work">Protfolio</a>
+                                    
+                                    </li>
+                                    <li>
+                                        <a class="page-scroll" href="#contact">Contact</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <!-- /.navbar-collapse -->
+                        </div>
+                        <!-- /.container -->
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Welcome Section -->
+    <section class="welcome-section jarallax over-layer-black sec-btm-style">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8">
+                    <div class="welcome-col text-center991">
+                        <h1>Hi, I'm <span>Oyindolapo Adefemi Agbaje</span></h1>
+                        <h3 class="cd-headline clip">
+                            <span class="cd-words-wrapper">
+                                <b class="is-visible">I am a web Developer</b>
+                                <b>I am very Professional</b>
+                                <b>Get my valuable services</b>
+                            </span>
+                        </h3>
+                        <ul>
+                            <li><a href="https://web.facebook.com/agbaje.oyindolapo/"><i class="fa fa-facebook"></i></a></li>
+                            <li><a href="www.linkedin.com/in/oyindolapo-agbaje-bba46719b
+
+"><i class="fa fa-linkedin"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="welcome-col">
+                        <img src="images/about/1.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section section-default" id="about">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="about-col col-default">
+                        <h2>Few Words about me</h2>
+                        <p>Highly skilled Fullstack Developer with over 3 years of experience in designing, developing, and
+                            maintaining robust and scalable web applications. Proficient in PHP and NODEJS, with extensive
+                            experience in optimizing SQL queries, integrating payment systems, and enhancing user interfaces.
+                            Proven ability to manage multiple projects, collaborate effectively with cross-functional teams, and
+                            deliver high-quality solutions in fast-paced environments.</p>
+                            <a href="images/portfolio/7.pdf" download="Resume.pdf">
+                                <button class="btn btn-default simple-default-btn" type="button">Download Resume</button>
+                            </a>
+                                                    <a href="https://wa.me/2348101216920" target="_blank">
+                            <button class="btn btn-default simple-default-btn btn-black" type="button">Contact me via WhatsApp</button>
+                        </a>                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="about-col col-default">
+                        <h2>My Skills</h2>
+                        <h5>With more than 3 years of experience</h5>
+                        <!-- Progress Bar Start -->
+                        <div class="progress-box">
+                            <h5>HTML <span class="color-heading pull-right">88%</span></h5>
+                            <div class="progress">
+                                <div class="progress-bar bg-color-base" role="progressbar" data-width="87"></div>
+                            </div>
+                        </div>
+                        <div class="progress-box">
+                            <h5>CSS <span class="color-heading pull-right">95%</span></h5>
+                            <div class="progress">
+                                <div class="progress-bar bg-color-base" role="progressbar" data-width="96"></div>
+                            </div>
+                        </div>
+                        <div class="progress-box">
+                            <h5>JavaScript <span class="color-heading pull-right">85%</span></h5>
+                            <div class="progress">
+                                <div class="progress-bar bg-color-base" role="progressbar" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="progress-box">
+                            <h5>NODEJS <span class="color-heading pull-right">85%</span></h5>
+                            <div class="progress">
+                                <div class="progress-bar bg-color-base" role="progressbar" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="progress-box">
+                            <h5>PHP<span class="color-heading pull-right">90%</span></h5>
+                            <div class="progress mb-none">
+                                <div class="progress-bar bg-color-base" role="progressbar" data-width="90"></div>
+                            </div>
+                        </div>
+                        <!-- Progress Bar Start -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Section -->
+    <section class="service-section section-default" id="service">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-lg-offset-3 col-md-8 col-md-offset-2 col-sm-8 col-sm-offset-2">
+                    <div class="default-title text-center">
+                        <h2>what I do</h2>
+                        <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4 col-sm-6 col-xs-6 full-wd600">
+                    <div class="serviceBox wow fadeInUp" data-wow-duration="1s" data-wow-delay="0s">
+                        <div class="service-icon">
+                            <i class="zmdi zmdi-laptop-mac"></i>
+                        </div>
+                        <h3 class="title">Web Design</h3>
+                        <p class="description">
+                            I create visually appealing, user-centric websites that effectively represent a brand and ensure seamless functionality across all devices.
+                        </p>
+                        <span class="number">1</span>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 col-xs-6 full-wd600">
+                    <div class="serviceBox wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s">
+                        <div class="service-icon">
+                            <i class="zmdi zmdi-language-javascript"></i>
+                        </div>
+                        <h3 class="title">Backend development</h3>
+                        <p class="description">
+                           I design and maintains the server, database, and application logic to ensure smooth data flow and secure functionality behind the scenes of a website or application.                        </p>
+                        <span class="number">2</span>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 col-xs-6 full-wd600">
+                    <div class="serviceBox wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.4s">
+                        <div class="service-icon">
+                            <i class="zmdi zmdi-view-dashboard"></i>
+                        </div>
+                        <h3 class="title">APIs</h3>
+                        <p class="description">
+                           I set rules and protocols that allow different software applications to communicate and share data, enabling integration and functionality between systems, apps, and services.                        </p>
+                        <span class="number">3</span>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 col-xs-6 full-wd600">
+                    <div class="serviceBox wow fadeInUp" data-wow-duration="1s" data-wow-delay="0s">
+                        <div class="service-icon">
+                            <i class="zmdi zmdi-devices"></i>
+                        </div>
+                        <h3 class="title">Quality Assurance and Automation</h3>
+                        <p class="description">
+                            I involve systematic processes to ensure that software products meet specified requirements and standards, utilizing automated testing tools to enhance efficiency, accuracy, and consistency in verifying functionality and performance.                        </p>
+                        <span class="number">4</span>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 col-xs-6 full-wd600">
+                    <div class="serviceBox wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s">
+                        <div class="service-icon">
+                            <i class="zmdi zmdi-search-in-file"></i>
+                        </div>
+                        <h3 class="title">Framework</h3>
+                        <p class="description">
+                            I create a structured platform that provides a foundation for developing software applications, offering pre-defined tools, libraries, and conventions to streamline the development process and promote best practices.
+
+
+
+
+
+
+                        </p>
+                        <span class="number">5</span>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 col-xs-6 full-wd600">
+                    <div class="serviceBox wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.4s">
+                        <div class="service-icon">
+                            <i class="zmdi zmdi-language-html5"></i>
+                        </div>
+                        <h3 class="title">Code Error Review</h3>
+                        <p class="description">
+                            I engage in Code Error Review to meticulously examine my code for bugs and inefficiencies, ensuring that my applications not only meet high-quality standards but also run smoothly and reliably for users. This process allows me to refine my coding skills, adhere to best practices, and contribute to the overall success of the projects I work on.
+                        </p>
+                        <span class="number">6</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Counter Section -->
+    <section class="counter-sec section-default jarallax over-layer-black">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 col-sm-6 col-xs-6 full-wd600">
+                    <div class="counter-box col-default wow fadeInLeft" data-wow-duration="1s" data-wow-delay="0s">
+                        <div class="counter">35</div>
+                        <p>PROJECTS COMPLETED</p>
+                        <i class="fa fa-handshake-o"></i>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 col-xs-6 full-wd600">
+                    <div class="counter-box col-default wow fadeInLeft" data-wow-duration="1s" data-wow-delay="0.2s">
+                        <div class="counter">60</div>
+                        <p>HAPPY CLIENTS</p>
+                        <i class="fa fa-heart"></i>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 col-xs-6 full-wd600">
+                    <div class="counter-box col-default wow fadeInLeft" data-wow-duration="1s" data-wow-delay="0.4s">
+                        <div class="counter">5</div>
+                        <p>Company work with</p>
+                        <i class="fa fa-coffee"></i>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 col-xs-6 full-wd600">
+                    <div class="counter-box col-default wow fadeInLeft" data-wow-duration="1s" data-wow-delay="0.6s">
+                        <div class="counter">2</div>
+                        <p>Winning Awards</p>
+                        <i class="fa fa-trophy"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio-section section-default" id="work">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-lg-offset-3 col-md-8 col-md-offset-2 col-sm-8 col-sm-offset-2">
+                    <div class="default-title text-center">
+                        <h2>My Portfolio</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="portfolio-col">
+                    <!-- Filter Nav -->
+                    <ul class="portfolio-nav">
+                        <li data-filter="all"> All </li>
+                        <li data-filter="1"> Web Design </li>
+                        <li data-filter="2"> Laravel </li>
+                       
+                    </ul>
+                    <!-- Filter Content -->
+                    <div class="filtr-container">
+                        <div class="col-xs-6 col-sm-4 col-md-3 filtr-item" data-category="1" data-sort="value">
+                            <div class="portfolio-item">
+                                <img src="images/portfolio/1.jpg" class="img-responsive" alt="portfolio">
+                                <div class="portfolio-item-info">
+                                    <div class="item-caption">
+                                        <ul>
+                                            <li>
+                                                <a href="images/portfolio/1.jpg" data-lightbox="lightbox" data-title="my project title"><i class="fa fa-search-plus" aria-hidden="true"></i></a>
+                                            </li>
+                                            <li>
+                                                <a href="#"><i class="fa fa-link" aria-hidden="true"></i></a>
+                                            </li>
+                                        </ul>
+                                        <h4><a href="#">Health care</a></h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xs-6 col-sm-4 col-md-3 filtr-item" data-category="1" data-sort="value">
+                            <div class="portfolio-item">
+                                <img src="images/portfolio/2.jpg" class="img-responsive" alt="portfolio">
+                                <div class="portfolio-item-info">
+                                    <div class="item-caption">
+                                        <ul>
+                                            <li>
+                                                <a href="images/portfolio/2.jpg" data-lightbox="lightbox" data-title="my project title"><i class="fa fa-search-plus" aria-hidden="true"></i></a>
+                                            </li>
+                                            <li>
+                                                <a href="#"><i class="fa fa-link" aria-hidden="true"></i></a>
+                                            </li>
+                                        </ul>
+                                        <h4><a href="#">Wedding</a></h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xs-6 col-sm-4 col-md-3 filtr-item" data-category="1 " data-sort="value">
+                            <div class="portfolio-item">
+                                <img src="images/portfolio/3.jpg" class="img-responsive" alt="portfolio">
+                                <div class="portfolio-item-info">
+                                    <div class="item-caption">
+                                        <ul>
+                                            <li>
+                                                <a href="images/portfolio/3.jpg" data-lightbox="lightbox" data-title="my project title"><i class="fa fa-search-plus" aria-hidden="true"></i></a>
+                                            </li>
+                                            <li>
+                                                <a href="#"><i class="fa fa-link" aria-hidden="true"></i></a>
+                                            </li>
+                                        </ul>
+                                        <h4><a href="#">Tehilla e-commerce</a></h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xs-6 col-sm-4 col-md-3 filtr-item" data-category=" 1" data-sort="value">
+                            <div class="portfolio-item">
+                                <img src="images/portfolio/4.jpg" class="img-responsive" alt="portfolio">
+                                <div class="portfolio-item-info">
+                                    <div class="item-caption">
+                                        <ul>
+                                            <li>
+                                                <a href="images/portfolio/4.jpg" data-lightbox="lightbox" data-title="my project title"><i class="fa fa-search-plus" aria-hidden="true"></i></a>
+                                            </li>
+                                            <li>
+                                                <a href="#"><i class="fa fa-link" aria-hidden="true"></i></a>
+                                            </li>
+                                        </ul>
+                                        <h4><a href="#">Dating App</a></h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xs-6 col-sm-4 col-md-3 filtr-item" data-category=" 1" data-sort="value">
+                            <div class="portfolio-item">
+                                <img src="images/portfolio/5.jpg" class="img-responsive" alt="portfolio">
+                                <div class="portfolio-item-info">
+                                    <div class="item-caption">
+                                        <ul>
+                                            <li>
+                                                <a href="images/portfolio/5.jpg" data-lightbox="lightbox" data-title="my project title"><i class="fa fa-search-plus" aria-hidden="true"></i></a>
+                                            </li>
+                                            <li>
+                                                <a href="#"><i class="fa fa-link" aria-hidden="true"></i></a>
+                                            </li>
+                                        </ul>
+                                        <h4><a href="#">Frontier Vista</a></h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xs-6 col-sm-4 col-md-3 filtr-item" data-category="1, 2" data-sort="value">
+                            <div class="portfolio-item">
+                                <img src="images/portfolio/6.jpg" class="img-responsive" alt="portfolio">
+                                <div class="portfolio-item-info">
+                                    <div class="item-caption">
+                                        <ul>
+                                            <li>
+                                                <a href="images/portfolio/6.jpg" data-lightbox="lightbox" data-title="my project title"><i class="fa fa-search-plus" aria-hidden="true"></i></a>
+                                            </li>
+                                            <li>
+                                                <a href="#"><i class="fa fa-link" aria-hidden="true"></i></a>
+                                            </li>
+                                        </ul>
+                                        <h4><a href="#">Todo Laravel</a></h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>               
+
+    <!-- Testimonial Section -->
+    <section class="testimonial-section jarallax over-layer-black" id="testimonial">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-lg-offset-3 col-md-8 col-md-offset-2 col-sm-8 col-sm-offset-2">
+                    <div class="default-title text-center">
+                        <h2>what Client say</h2>
+                        <p>"Crafting Solutions, Creating Success."
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="testimonial-carousel" data-slick='{"slidesToShow": 2, "slidesToScroll": 1}'>
+                        <div class="testimonial-item">
+                            <div class="testimonial-item-content">
+                                <div class="testimonial-img">
+                                    <img src="images/testimonial/101.jpg" alt="">
+                                </div>
+                                <p>Working with Oyindolapo was an absolute pleasure! His attention to detail and commitment to quality exceeded our expectations. He transformed our vision into a functional and beautiful website, and we couldn’t be happier with the results!"</p>
+                                <h4>Adedoyin Mojeed</h4>
+                                <span>CEO, Prima Matrix</span>
+                            </div>
+                        </div>
+                        <div class="testimonial-item">
+                            <div class="testimonial-item-content">
+                                <div class="testimonial-img">
+                                    <img src="images/testimonial/102.png" alt="">
+                                </div>
+                                <p>"Oyindolapo's ability to troubleshoot and optimize code is impressive. His contributions significantly improved our project's performance and user experience. I highly recommend him for any web development team!"</p>
+                                <h4>Fatuberu Tobi </h4>
+                                <span>Team Member, Mckodev</span>
+                            </div>
+                        </div>
+                        <div class="testimonial-item">
+                            <div class="testimonial-item-content">
+                                <div class="testimonial-img">
+                                    <img src="images/testimonial/103.jpg" alt="">
+                                </div>
+                                <p>"Not only is Oyindolapo technically skilled, but she’s also a great team player. Her positive attitude and willingness to share knowledge created a collaborative environment that inspired us all."</p>
+                                <h4>Olamiposi Olarewaju</h4>
+                                <span>CEO, Everything by Olami</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-sec section-default over-layer-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="contact-title">
+                        <h2>Reach Me</h2>
+                    </div>
+                </div>
+                <div class="col-md-4">
+    <div class="contact-info-box wow fadeInLeft" data-wow-duration="1s" data-wow-delay="0s">
+        <div class="info-box">
+            <i class="fa fa-map-marker" aria-hidden="true"></i>
+            <a href="https://www.google.com/maps/search/?api=1&query=Lagos,+Nigeria" target="_blank" style="text-decoration: none; color: inherit;">
+                Address: Lagos, Nigeria
+            </a>
+        </div>
+    </div>
+</div>
+
+                <div class="col-md-4">
+    <div class="contact-info-box wow fadeInLeft" data-wow-duration="1s" data-wow-delay="0.2s">
+        <div class="info-box">
+            <i class="fa fa-phone" aria-hidden="true"></i>
+            <p><a href="tel:+2348101216920" style="text-decoration: none; color: inherit;">(+234) 810 121 6920</a></p>
+        </div>
+    </div>
+</div>
+<div class="col-md-4">
+    <div class="contact-info-box wow fadeInLeft" data-wow-duration="1s" data-wow-delay="0.4s">
+        <div class="info-box">
+            <i class="fa fa-envelope" aria-hidden="true"></i>
+            <p><a href="mailto:agbajeoyindolapo0@gmail.com" style="text-decoration: none; color: inherit;">agbajeoyindolapo0@gmail.com</a></p>
+        </div>
+    </div>
+</div>
+
+          
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    </section>
+
+    <!-- footer start -->
+    <footer class="main-footer">
+        <div class="copyright">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="copyright-col text-center">
+                            <p>Copyright ©2024 <a href="https://wa.me/2348101216920" target="_blank">Oyindolapoh</a> All Rights Reserved</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </footer>
+
+    <!-- jQuery -->
+    <script src="js/jquery.min.js"></script>
+
+    <!-- Bootstrap Core JavaScript -->
+    <script src="js/bootstrap.min.js"></script>
+
+    <!-- All Included JavaScript -->
+    <script src="js/jquery.easing.min.js"></script>
+    <script src="js/scrolling-nav.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script src="js/animated-text.js"></script>
+    <script src="js/slick.min.js"></script>
+    <script src="js/jquery.appear.js"></script>
+    <script src="js/progress-bar-min.js"></script>
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/jquery.countup.min.js"></script>
+    <script src="js/jarallax.js"></script>
+    <script src="js/lightbox.min.js"></script>
+    <script src="js/dyscrollup.js"></script>
+    <script src="js/jquery.mb.YTPlayer.min.js"></script>
+    <script src="js/jquery.ripples.js"></script>
+    <script src="js/imagesloaded.min.js"></script>
+    <script src="js/jquery.filterizr.min.js"></script>
+
+    <!-- Google map -->
+    <script src="js/google-map.js"></script>
+    <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDdEPAHqgxFK5pioDAB3rsvKchAtXxRGO4&amp;callback=initMap"></script>
+
+    <!-- Custom Js -->
+    <script src="js/main.js"></script>
+
+    <!-- AJAX Contact Form Using -->
+    <script src="js/app.js"></script>
+
+</body>
+
+
+</html>
